@@ -8,8 +8,8 @@ text-maze 2 uses 16 premade T-IMG images. (15 for the maze perspective views and
           
 lookup.sh -used in wall detection logic         
 T-IMG.sh -used to display the current maze perspective view.      
-play-text-maze.sh -runs the game in the terminal designated in          
-`term.config.txt`         
+play-text-maze.sh -runs the game in the terminal designated in the config file.          
+         
 mazesearch.sh is located in the          
 `MAZE`          
 directory and searches for the main maze files (.MAZE)          
